@@ -1,0 +1,18 @@
+{
+  "code": "DEMO123",
+  "name": "DemoCo",
+  "naics": [
+    "523150"
+  ],
+  "regions": [
+    "US",
+    "US-NY"
+  ],
+  "values": [
+    "privacy",
+    "worker_safety",
+    "ai_ethics",
+    "intellectual_property"
+  ],
+  "last_saved": "2025-09-25"
+}
